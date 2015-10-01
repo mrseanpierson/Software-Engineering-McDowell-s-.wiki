@@ -2,7 +2,7 @@ Team Charter
 
 here is a framework
 
-Mission
+# Mission
 
 The mission statement defines what the team will and will not do. It is the team's reason for existence. It should be presented in terms of how it will serve its team members and its clients.
 
