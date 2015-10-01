@@ -1,4 +1,3 @@
-Team Charter
 
 here is a framework
 
