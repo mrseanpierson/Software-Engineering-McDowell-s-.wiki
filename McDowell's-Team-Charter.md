@@ -12,17 +12,17 @@ A statement of values provide the principles that guide the team to accomplishin
 
 Our standards follow up to select coding standards recommended by the ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices:
 
-    1. PUBLIC - Software engineers shall act consistently with the public interest.
++ PUBLIC - Software engineers shall act consistently with the public interest.
 
-    2. PRODUCT - Software engineers shall ensure that their products and related modifications meet the highest professional standards possible.
++ PRODUCT - Software engineers shall ensure that their products and related modifications meet the highest professional standards possible.
 
-    3. JUDGMENT - Software engineers shall maintain integrity and independence in their professional judgment.
++ JUDGMENT - Software engineers shall maintain integrity and independence in their professional judgment.
 
-    4. MANAGEMENT - Software engineering managers and leaders shall subscribe to and promote an ethical approach to the management of software development.
++ MANAGEMENT - Software engineering managers and leaders shall subscribe to and promote an ethical approach to the management of software development.
 
-    5. PROFESSION - Software engineers shall advance the integrity and reputation of the profession consistent with the public interest.
++ PROFESSION - Software engineers shall advance the integrity and reputation of the profession consistent with the public interest.
 
-    6. COLLEAGUES - Software engineers shall be fair to and supportive of their colleagues.
++ COLLEAGUES - Software engineers shall be fair to and supportive of their colleagues.
 
 Scoring: To receive full credit on the charter, teams must include at least 2 values. All teams must make a statement about their CodingStandards and include a description of CodingStandards used by the team.
 
