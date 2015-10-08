@@ -28,7 +28,7 @@ Scoring: To receive full credit on the charter, teams must include at least 2 va
 
 # Operating Strategies
 
-All team members shall reply to all emails on the matters of the group project within 12 hours. Meetings will be pre-arranged via said emails or during class time. During the meetings, the group shall assign, merge work and collaborate on new ideas. Meetings shall take place directly after Software Engineering at 11 AM, or when an a significant technical event occurs, or when all members are called together via email.
+All team members shall reply to all emails on the matters of the group project within 12 hours. Meetings will be pre-arranged via said emails or during class time. During the meetings, the group shall assign, merge work and collaborate on new ideas. Should a team member find themselves unable to complete their assigned task, another member shall assist and oversee that member until their portion is done or until they feel confident with their work. Meetings shall take place directly after Software Engineering at 11 AM, or when an a significant technical event occurs, or when all members are called together via email.
 
 Scoring: To receive full credit on the charter, teams should list at least 5 operating goals.
 
@@ -59,7 +59,7 @@ Should a member become suddenly unavailable for a long period of time, the remai
 
 Here are some example protocols:
 
-# The Check-In Protocol
+## The Check-In Protocol
 
 Before pushing data to the remote git repository's master branch, a team member must:
 
@@ -68,7 +68,10 @@ Push the feature branch to the remote repository.
 Ask another team member to pull the feature branch and run all test suites. If all test suites pass for the team member, proceed to step 4. Otherwise, fix bugs.
 Locally, merge the feature branch with the master branch. Run all test suites.
 With consent and oversight from the Version Control Monitor, push the merged master branch.
-# The Intervention Protocol
+
+_Copied from sample Team Charter_
+
+## The Intervention Protocol
 
 Sometimes, for whatever reason, some team members feel that others are not doing their part to contribute to the project. Sometimes it is because teams are not making expectations clear about the work that needs to be done. Sometimes it is because one team member has a full course load, poor time management, or multiple external commitments.
 
