@@ -73,9 +73,7 @@ _Copied from sample Team Charter_
 
 ### The Intervention Protocol
 
-Sometimes, for whatever reason, some team members feel that others are not doing their part to contribute to the project. Sometimes it is because teams are not making expectations clear about the work that needs to be done. Sometimes it is because one team member has a full course load, poor time management, or multiple external commitments.
-
-Team members shall meet once a week to discuss expectations of work. At these meetings, every team member shall make a promise of what is to be done in the following week. Team member promises should be recorded by each team individual, but for clarity, every team member shall record every member's promise. If a team member fails to complete a promise two times, the teams shall:
+The following are the actions taken should a team member become severely inadequate.
 
 Level One: Discuss it at the next meeting. Team members shall use language that is professional and caring. Anne Fisher suggests, "Last week, my understanding was that you'd be doing X and I would cover Y, but I ended up doing both. What was up with that? Did you understand this project the same way I did? How did you see your part in it?"
 If the team member successfully completes all remaining promises, then great. Otherwise, the team can:
