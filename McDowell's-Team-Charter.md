@@ -4,17 +4,7 @@ here is a framework
 
 # Mission
 
-The mission statement defines what the team will and will not do. It is the team's reason for existence. It should be presented in terms of how it will serve its team members and its clients.
-
-Good mission statements are powerful, crisp, and easy to connect with. Here are some examples:
-
-From Levi Strauss & Co, "People love our clothes and trust our company. We will market the most appealing and widely worn casual clothing in the world. We will clothe the world."
-
-From IBM, "Operating a safe and secure government."
-
-From Nike, "To Bring Inspiration and innovation to every athlete in the world."
-
-Scoring: To receive full credit on the charter, teams must include a well-written mission statement.
+To effectively and intuitively display our data set.
 
 # Values
 
