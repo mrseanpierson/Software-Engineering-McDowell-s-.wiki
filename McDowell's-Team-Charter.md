@@ -59,7 +59,7 @@ Should a member become suddenly unavailable for a long period of time, the remai
 
 Here are some example protocols:
 
-## The Check-In Protocol
+### The Check-In Protocol
 
 Before pushing data to the remote git repository's master branch, a team member must:
 
@@ -71,7 +71,7 @@ With consent and oversight from the Version Control Monitor, push the merged mas
 
 _Copied from sample Team Charter_
 
-## The Intervention Protocol
+### The Intervention Protocol
 
 Sometimes, for whatever reason, some team members feel that others are not doing their part to contribute to the project. Sometimes it is because teams are not making expectations clear about the work that needs to be done. Sometimes it is because one team member has a full course load, poor time management, or multiple external commitments.
 
