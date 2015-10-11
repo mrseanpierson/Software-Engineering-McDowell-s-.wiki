@@ -28,9 +28,7 @@ Scoring: To receive full credit on the charter, teams must include at least 2 va
 
 # Operating Strategies
 
-All team members shall reply to all emails on the matters of the group project within 12 hours. Meetings will be pre-arranged via said emails or during class time. During the meetings, the group shall assign, merge work and collaborate on new ideas. Should a team member find themselves unable to complete their assigned task, another member shall assist and oversee that member until their portion is done or until they feel confident with their work. Meetings shall take place directly after Software Engineering at 11 AM, or when an a significant technical event occurs, or when all members are called together via email.
-
-Scoring: To receive full credit on the charter, teams should list at least 5 operating goals.
+All team members shall reply to all emails on the matters of the group project within 12 hours. Meetings will be pre-arranged via said emails or during class time. During the meetings, the group shall assign, merge work and collaborate on new ideas. Should a team member find themselves unable to complete their assigned task, another member shall assist and oversee that member until their portion is done or until they feel confident with their work. Meetings shall take place directly after Software Engineering at 11 AM, or when an a significant technical event occurs, or when all members are called together via email or in class.
 
 # Roles and Responsibilities
 
@@ -41,23 +39,21 @@ aesthetic, HTML
 documentation
 version control
 
-This section describes the key roles supporting the project. Teams may define roles according to the tastes and strengths of the team members. While this section need not outline every single role demanded by the project, teams should choose certain individuals or pairs to lead certain aspects of the project. Here are some example roles, though many others are possible.
 
-Data Steward. Person who scrapes, assembles, and cleans up all data required by the project. This portion will be assigned to Sean Pierson and Tyler.
+Data Steward. Person who scrapes, assembles, and cleans up all data required by the project. This portion will be assigned to Sean Pierson and Tyler Honsinger.
 
 Front-end Designer. This person is in charge of designing what the user looks at and uses. This includes buttons, layout, themes and styles. This portion will be assigned to Max Oakes.
 
 Documentation Czar. Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct. This portion will be assigned to Max Oakes.
 
-Version Control Monitor. Person who has an expertise in git, monitors check-ins by all team members, and affirms that the master branch is ready and working for pull by Dr. Crenshaw. This portion will be assigned to Tyler.
+Version Control Monitor. Person who has an expertise in git, monitors check-ins by all team members, and affirms that the master branch is ready and working for pull by Dr. Crenshaw. This portion will be assigned to Tyler Honsinger.
 
 Scoring: To receive full credit on the charter, teams should list at least 1 role per team member.
 
 # Protocols
 
-Should a member become suddenly unavailable for a long period of time, the remaining members shall contact Dr. Crenshaw about the matter and will finish the code with modified roles and time tables. Since there are unforeseen technical issues that may arise, all members shall use a dedicated branch and will merge when ever it is fully functioning and all members give consent for a merge to the master branch.
+Should a member become suddenly unavailable for a more than 12 hours, the remaining members shall contact Dr. Crenshaw about the matter. If an additional 12 hours has passed after the meeting with Dr. Crenshaw, than the remaining responsive team members will divide the work of the unresponsive member evenly and will finish the code with modified roles and time tables. Since there are unforeseen technical issues that may arise, all members shall use an individual dedicated branch to work on their assigned task. Each of this individual branches will merge with master when it is fully functioning and all members give consent.
 
-Here are some example protocols:
 
 ### The Check-In Protocol
 
@@ -75,10 +71,9 @@ _Copied from sample Team Charter_
 
 The following are the actions taken should a team member become severely inadequate.
 
-Level One: Discuss it at the next meeting. Team members shall use language that is professional and caring. Anne Fisher suggests, "Last week, my understanding was that you'd be doing X and I would cover Y, but I ended up doing both. What was up with that? Did you understand this project the same way I did? How did you see your part in it?"
-If the team member successfully completes all remaining promises, then great. Otherwise, the team can:
+First Transgression: The team members that are adequate will talk to the inadequate member at the next team meeting to judge if the transgression(s) were temporary, accidental, or otherwise not the fault of the transgressor. In any case, the transgressor will be confronted by the team. 
 
-Level Two: Recommend that the team member get assistance with his or her part of the work. All team members are always welcome to see Dr. Crenshaw during office hours or over e-mail to get assistance. The Health Center also offers the Learning Resource Center, giving students guidance on study habits, time management, or group process.
+Second Transgression: The team members not in question will recommend that the team member get assistance with his or her part of the work. All team members are always welcome to see Dr. Crenshaw during office hours or over e-mail to get assistance. It will also be conveyed to the transgressor that the Health Center also offers help to students with guidance on study habits, time management, and working effectively in a group.
 If, after completing levels one and two, the team member is still failing to complete promises, the team may approach Dr. Crenshaw for help on how to handle the situation.
 
 Scoring. To receive full credit on the charter, teams should list at least 1 protocol
