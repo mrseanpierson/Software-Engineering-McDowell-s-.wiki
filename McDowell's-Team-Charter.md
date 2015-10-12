@@ -59,9 +59,9 @@ Should a member become suddenly unavailable for a more than 12 hours, the remain
 
 Before pushing data to the remote git repository's master branch, a team member must:
 
-On the feature branch, run all test suites.
-Push the feature branch to the remote repository.
-Ask another team member to pull the feature branch and run all test suites. If all test suites pass for the team member, proceed to step 4. Otherwise, fix bugs.
+On the individual feature branch, run all test suites.
+Push the individual feature branch to the remote repository.
+Ask another team member to pull the individual feature branch and run all test suites. If all test suites pass for the team member, proceed to step 4. Otherwise, fix bugs.
 Locally, merge the feature branch with the master branch. Run all test suites.
 With consent and oversight from the Version Control Monitor, push the merged master branch.
 
@@ -71,9 +71,8 @@ _Copied from sample Team Charter_
 
 The following are the actions taken should a team member become severely inadequate.
 
-First Transgression: The team members that are adequate will talk to the inadequate member at the next team meeting to judge if the transgression(s) were temporary, accidental, or otherwise not the fault of the transgressor. In any case, the transgressor will be confronted by the team. 
+First Transgression: The team members that are not in question will talk to the inadequate member at the next team meeting to judge if the transgression(s) were temporary, accidental, or otherwise not the fault of the transgressor. In any case, the transgressor will be confronted by the team in order to keep the project on schedule and to keep the group dynamic as positive as possible.
 
-Second Transgression: The team members not in question will recommend that the team member get assistance with his or her part of the work. All team members are always welcome to see Dr. Crenshaw during office hours or over e-mail to get assistance. It will also be conveyed to the transgressor that the Health Center also offers help to students with guidance on study habits, time management, and working effectively in a group.
-If, after completing levels one and two, the team member is still failing to complete promises, the team may approach Dr. Crenshaw for help on how to handle the situation.
+Second Transgression: The team members not in question will recommend that the transgressor get assistance with his part of the work. The suggestion will be made to the transgressor to go and see Dr. Crenshaw for help if the reason for transgression is inability to complete their assigned role. It will also be conveyed to the transgressor that the Health Center also offers help to students with guidance on study habits, time management, and working effectively in a group. It is important that the group dynamic stay positive, so there will not be any accusatory or harsh words exchanged. 
 
-Scoring. To receive full credit on the charter, teams should list at least 1 protocol
+Third Transgression: In this case, the team will meet with Dr. Crenshaw to discuss what further steps to take in regards to the transgressor and the project itself, including all documentation and code.
