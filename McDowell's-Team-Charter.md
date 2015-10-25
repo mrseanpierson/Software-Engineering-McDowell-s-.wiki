@@ -4,7 +4,7 @@ here is a framework
 
 # Mission
 
-To effectively and intuitively display useful and interesting data.
+To effectively and intuitively display the correlation between each area of study and how confident they are in writing thesis based on where they start their research.
 
 # Values
 
