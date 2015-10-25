@@ -51,7 +51,7 @@ Before pushing data to the remote git repository's master branch, a team member 
 
 _Copied from sample Team Charter_
 
-### The Intervention Protocol
+### The Transgression Protocol
 
 The following are the actions taken should a team member become severely inadequate.
 
