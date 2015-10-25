@@ -1,7 +1,3 @@
-DATA: Correlation between each area of study and how confident they are in writing thesis
-      and where they start their research
-here is a framework
-
 # Mission
 
 To effectively and intuitively display the correlation between each area of study and how confident they are in writing thesis based on where they start their research.
