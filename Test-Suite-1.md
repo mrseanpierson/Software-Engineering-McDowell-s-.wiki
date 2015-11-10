@@ -1,5 +1,5 @@
 In order to assure that our Product does what it should for Test Suite 1, do the following:
-
+ Download our repo and run index.html in the public folder
 ## Test Suite 1
 1. Select any major from the drop down and then press 'Go!'
 2. Select the 'Business' major from the drop down menu and then press 'Go!'
