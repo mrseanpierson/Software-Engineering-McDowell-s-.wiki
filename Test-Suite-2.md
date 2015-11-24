@@ -1,7 +1,5 @@
-#### Product Name:
-GRAPH  
-#### Team Members:
-Sean Pierson, Max Oakes, Tyler Honsinger  
+**Product Name:** GRAPH  
+**Team Members:** Sean Pierson, Max Oakes, Tyler Honsinger  
 
 # Setup Information
 
@@ -11,15 +9,15 @@ Sean Pierson, Max Oakes, Tyler Honsinger
 
 # Tests
 
-### Test Case Number:  MCD-2-00
+**Test Case Number:**  MCD-2-00
 
-### Author: Tyler Honsinger
+**Author:** Tyler Honsinger
 
-### Name:  Does the graph change?
+**Name:**  Does the graph change?
 
-### Purpose:  When successful this test will demonstrate that the user can view any of the major archetypes' confidence levels.
+**Purpose:**  When successful this test will demonstrate that the user can view any of the major archetypes' confidence levels.
 
-### Precondition:  The computer is on and has an active network connection.  Google Chrome is installed on the operating system.
+**Precondition:**  The computer is on and has an active network connection.  Google Chrome is installed on the operating system.
 
 
 ### Steps
